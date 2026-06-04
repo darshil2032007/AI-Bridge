@@ -144,7 +144,7 @@ This generates a `dist/` folder — the ready-to-load Chrome Extension.
 
 ## Project Structure
 
-```
+```text
 ai-bridge/
 ├── src/
 │   ├── background/
@@ -179,17 +179,57 @@ ai-bridge/
 │       ├── storage.ts             # Chrome Storage helpers
 │       ├── groq.ts                # Groq API integration
 │       └── selectors.ts           # Resilient DOM utilities
+│
 ├── public/
-│   └── icons/                     # Extension icons
+│   └── icons/                     # Source extension icons
+│
+├── dist/                          # Production build (load this into Chrome)
+│   ├── assets/
+│   │   ├── popup-dkPgeurC.js
+│   │   └── popup-PayiPpjr.css
+│   ├── content/
+│   │   ├── icons/
+│   │   │   ├── icon16.png
+│   │   │   ├── icon32.png
+│   │   │   ├── icon48.png
+│   │   │   └── icon128.png
+│   │   ├── chatgpt.js
+│   │   ├── claude.js
+│   │   ├── gemini.js
+│   │   ├── grok.js
+│   │   └── perplexity.js
+│   ├── icons/
+│   │   ├── icon16.png
+│   │   ├── icon32.png
+│   │   ├── icon48.png
+│   │   └── icon128.png
+│   ├── background.js
+│   ├── manifest.json
+│   └── popup.html
+│
 ├── manifest.json                  # Chrome Extension Manifest V3
 ├── popup.html                     # Popup HTML entry
+├── build.mjs                      # Build script
 ├── vite.config.ts                 # Vite build config
 ├── tailwind.config.ts             # Tailwind config
 ├── tsconfig.json                  # TypeScript config
-└── package.json
+├── tsconfig.node.json             # Node TypeScript config
+├── postcss.config.js              # PostCSS config
+├── package.json                   # Project dependencies & scripts
+├── package-lock.json              # Dependency lock file
+├── README.md                      # Project documentation
+└── .gitignore                     # Git ignore rules
 ```
 
----
+### Notes
+
+* `src/` contains the complete source code for development and contributions.
+* `dist/` contains the compiled Chrome Extension ready for installation.
+* End users should load the `dist/` folder via `chrome://extensions`.
+* Contributors should work inside the `src/` directory and run `npm run build` after making changes.
+
+```
+```
 
 ## Development
 
