@@ -1,6 +1,11 @@
 # AI Bridge — Chrome Extension
+![Chrome Extension](https://img.shields.io/badge/Chrome-Extension-blue)
+![React](https://img.shields.io/badge/React-18-61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-blue)
+![License](https://img.shields.io/badge/License-MIT-green)
+![Open Source](https://img.shields.io/badge/Open%20Source-Yes-success)
 
-> Transfer conversations between AI platforms seamlessly. Extract context from ChatGPT, Claude, Gemini, Perplexity, or Grok and continue on any other platform without losing important context.
+> Transfer conversations between ChatGPT, Claude, Gemini, Perplexity, and Grok without losing context. AI Bridge extracts conversation history, generates structured context using Groq AI, and helps you continue your work seamlessly across AI platforms.
 
 ---
 
@@ -12,6 +17,60 @@
 - **Usage Tracking**: Monitors context window usage with visual progress bar
 - **Dark Mode UI**: Beautiful glassmorphism design
 - **100% Local**: Your API key is stored in Chrome's local storage. No backend, no database.
+
+---
+## Demo
+
+### ChatGPT → Claude
+
+1. Open your ChatGPT conversation
+2. Click AI Bridge
+3. Extract & Transfer Context
+4. Select Claude
+5. Continue instantly with full project context
+
+### Claude → Gemini
+
+Repeat the same workflow with any supported platform.
+
+---
+## Screenshots
+
+### Home Screen
+
+![Home](screenshots/home.png)
+
+### Context Analysis
+
+![Analysis](screenshots/analysis.png)
+
+### Transfer Screen
+
+![Transfer](screenshots/transfer.png)
+
+### Settings
+
+![Settings](screenshots/settings.png)
+
+---
+## 🚀 Quick Installation (Recommended for Users)
+
+If you only want to use AI Bridge and not contribute to development:
+
+1. Download the repository ZIP from GitHub
+2. Extract the ZIP file
+3. Open Chrome and navigate to:
+
+```txt
+chrome://extensions
+```
+
+4. Enable **Developer Mode**
+5. Click **Load Unpacked**
+6. Select the `dist/` folder
+7. Click the AI Bridge extension icon
+8. Add your Groq API Key
+9. Start transferring conversations between AI platforms
 
 ---
 
@@ -225,6 +284,111 @@ Rather than hardcoding brittle CSS class names (which change frequently), the ad
 
 ---
 
-## License
+## 🤝 Contributing
 
-MIT — free to use, modify, and distribute.
+Contributions are welcome and greatly appreciated.
+
+### Development Setup
+
+```bash
+git clone https://github.com/YOUR_USERNAME/AI-Bridge.git
+
+cd ai-bridge
+
+npm install
+
+npm run dev
+```
+
+### Build Extension
+
+```bash
+npm run build
+```
+
+### Contribution Workflow
+
+1. Fork the repository
+2. Create a new branch
+
+```bash
+git checkout -b feature/my-feature
+```
+
+3. Make your changes
+4. Commit your changes
+
+```bash
+git commit -m "Add new feature"
+```
+
+5. Push your branch
+
+```bash
+git push origin feature/my-feature
+```
+
+6. Open a Pull Request
+
+---
+
+## 🗺️ Roadmap
+
+### Current
+
+* [x] ChatGPT Support
+* [x] Claude Support
+* [x] Gemini Support
+* [x] Perplexity Support
+* [x] Grok Support
+* [x] Context Analysis via Groq
+* [x] One-Click Context Transfer
+* [x] Usage Tracking
+
+### Planned
+
+* [ ] Firefox Extension Support
+* [ ] Microsoft Edge Support
+* [ ] Context History
+* [ ] Export Conversations
+* [ ] One-Click Auto Transfer
+* [ ] Chrome Web Store Release
+* [ ] AI Usage Analytics Dashboard
+
+---
+
+## 👨‍💻 Author
+
+### Darshil Savaliya
+
+GitHub: https://github.com/YOUR_GITHUB_USERNAME
+
+If you find this project useful, consider starring ⭐ the repository and sharing it with others.
+
+---
+
+## 🌟 Support The Project
+
+If AI Bridge helps you maintain context across AI platforms:
+
+⭐ Star the repository
+
+🐛 Report bugs
+
+💡 Suggest features
+
+🤝 Contribute improvements
+
+Every contribution helps make AI Bridge better.
+
+---
+
+## 📜 License
+
+MIT License
+
+Copyright (c) 2026 Darshil Savaliya
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files to deal in the Software without restriction.
+
+See the LICENSE file for full details.
